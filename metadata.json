@@ -1,0 +1,6 @@
+{
+  "name": "Riverbug Padas",
+  "description": "Padas River white-water rafting pages for Riverbug Padas in Sabah, Malaysia, featuring the historic railway journey, day packages, multi-day adventures, camps, safety information, FAQs, and WhatsApp booking enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
